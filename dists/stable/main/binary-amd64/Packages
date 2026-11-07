@@ -1,0 +1,18 @@
+Package: libbitcoin-server
+Version: 4.0.3524-preview
+Architecture: amd64
+Maintainer: libbitcoin developers <eric@voskuil.org>
+Installed-Size: 48276
+Filename: pool/main/l/libbitcoin-server/libbitcoin-server_4.0.3524-preview_amd64.deb
+Size: 12601042
+MD5sum: f9ddfcbb81795d3dad5b265c690dbfc5
+SHA1: 22d4bd4dc39f29ceb6d5d0d9177d42f08a617530
+SHA256: dd6754e4f1d84a6255ae460df6f0144849b71c3c851018d95f65744b34aade5c
+Section: net
+Priority: optional
+Homepage: https://github.com/libbitcoin/libbitcoin-server
+Description: Bitcoin Full Node and Query Server
+ Libbitcoin Server (bs) is a full bitcoin node and query server. The package
+ contains processor variants of bs, and installation links the best variant
+ the processor supports as /usr/bin/bs.
+
