@@ -127,7 +127,7 @@ jobs:
         if: steps.generate.outputs.changed == 'true'
         shell: bash
         env:
-          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+          SIGNING_KEY: ${{ secrets.PGP_SIGNING_KEY }}
         run: |
           echo "${SIGNING_KEY}" | gpg --batch --import
 
@@ -136,7 +136,7 @@ jobs:
         shell: bash
         working-directory: apt
         env:
-          SIGNING_PASSPHRASE: ${{ secrets.SIGNING_PASSPHRASE }}
+          SIGNING_PASSPHRASE: ${{ secrets.PGP_SIGNING_PASSPHRASE }}
         run: |
           apt-ftparchive             -o APT::FTPArchive::Release::Origin=libbitcoin             -o APT::FTPArchive::Release::Label=libbitcoin             -o APT::FTPArchive::Release::Suite=stable             -o APT::FTPArchive::Release::Codename=stable             -o APT::FTPArchive::Release::Architectures="${ARCHITECTURES}"             -o APT::FTPArchive::Release::Components=main             release "${SUITE}" > Release
           mv Release "${SUITE}/Release"
