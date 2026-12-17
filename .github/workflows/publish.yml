@@ -24,7 +24,7 @@ jobs:
     env:
       REPOSITORIES: "libbitcoin-system libbitcoin-server libbitcoin-explorer"
       ARCHITECTURES: "amd64 arm64"
-      PAGES: "gh-pages"
+      PAGES: "main"
       SUITE: "dists/stable"
 
     steps:
